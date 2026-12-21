@@ -48,7 +48,9 @@ const { mes, mesSolo, year, previo, veces, url, formulario, medios, severidad, n
   <div class="pareja">
     <figure class="grafica">
       <h3>Cómo se producen</h3>
-      <p class="aclaracion">Las cinco vías más citadas en {mes}.</p>
+      <p class="aclaracion">
+        Las cinco vías más citadas en {mes}. Una misma notificación puede indicar varias.
+      </p>
       <Barras datos={medios} total={formulario} />
     </figure>
     <figure class="grafica">
